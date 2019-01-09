@@ -16,11 +16,10 @@ All required dependencies should be installed with the three above packages (e.g
 
 
 ## Setting Up Pixhawk 4
-* Refer to the page [here]
+* Refer to the page [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Pixhawk-4)
 
 ## Setting Up FPV
-* Refer to the page [here]
+* Refer to the page [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
 
-Should be blue not black when disconnected. Black indicates driver error. Try reinstalling and restarting computer or try [this](https://www.youtube.com/watch?v=0F2FuWTExoY) fix.
 
 
