@@ -14,3 +14,6 @@ Enter in command line (also try restarting computer):
 pip install pySerial
 ```
 
+##
+# servo.py and servo_FPV.py not moving servo
+As the Pixhawk is not used as a flight controller there is no need for arming and there should still be full control of the dropping servos. If running into issues consider setting `ARMING_CHECK` to 0 in parameters on QGroundControl. 
