@@ -6,11 +6,11 @@ Welcome to the [University of Alberta](https://www.ualberta.ca/) [Aero Heavy Lif
 
 # Code 
 There are five different versions of the program, click on one to find out more such as wiring diagrams, usage, and more:
-* servo.py - Pixhawk 4 is only used to activate servos and does not control the plane.
+* [servo.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo.py) - Pixhawk 4 is only used to activate servos and does not control the plane. Provides useful telemetry data. 
 * [FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/FPV.py) - FPV video feed is streamed using OpenCV and Python. 
-* servo_FPV.py - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is also displayed.
-* servo_FC.py - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB).
-* servo_FC_FPV.py - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). FPV video feed is included with a targeting overlay.
+* [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py) - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is also displayed.
+* [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB).
+* [servo_FC_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). FPV video feed is included with a targeting overlay.
 
 # Trouble Shooting 
 * [Trouble Shooting Guide](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Trouble-Shooting) - Guide for fixing a variety of issues that were discovered during development. 
