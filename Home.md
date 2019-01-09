@@ -1,5 +1,5 @@
 # Home 
-Welcome to the [University of Alberta](https://www.ualberta.ca/) [Aero Heavy Lift Group](http://aerohlg.com/) Advanced Class Data Acquisition System Wiki! Here you will find in depth resources for the 2019 Data Acquisition System (DAS) for UofA's Aero HLG Advanced Class aircraft for the SAE Aero Design competition. The programs are upgraded from the previous program located [here](https://github.com/MarkSherstan/Aero_HLG_2018_DAS).
+Welcome to the [University of Alberta](https://www.ualberta.ca/) [Aero Heavy Lift Group](http://aerohlg.com/) Advanced Class Data Acquisition System Wiki! Here you will find in depth resources for the 2019 Data Acquisition System (DAS) for UofA's Aero HLG Advanced Class aircraft for the [SAE Aero Design](https://www.saeaerodesign.com/) competition. The programs are upgraded from the previous program located [here](https://github.com/MarkSherstan/Aero_HLG_2018_DAS).
 
 # Getting Started
 * [Getting started](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Getting-Started) with required python packages, setting up necessary configurations for the flight controller and FPV, and installing additional required programs.
