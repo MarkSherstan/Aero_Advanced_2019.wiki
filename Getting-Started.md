@@ -51,4 +51,13 @@ The following values are the way I configured my transmitter / receiver. Other s
 * Refer to the page [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
 
 
+## ARMING
+Down to the right on throttle otherwise servo 3 (throttle) wont do anything
+Compass must be calibrated with flight controller and not sperate. Disable compass 2 (secondary internal) due to interference from electronics in the area.
+
+Go to safety to see arming checks and disable as required.
+
+How to disable GPS? --> need to test more
+
+ARMING_RUDDER --> No disable option but can change it here
 
