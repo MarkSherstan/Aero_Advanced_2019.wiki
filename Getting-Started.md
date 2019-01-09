@@ -16,6 +16,7 @@ All required dependencies should be installed with the three above packages (e.g
 * [QGroundControl](https://docs.qgroundcontrol.com/en/releases/daily_builds.html) - Must use beta version. Stable release does not work as of January 2019 due to FMU-V5
 * [APM Planner 2](http://ardupilot.org/planner2/) - Alternative to QGroundControl. All guides will refernce QGC. 
 * [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installation.html) - Gives more options but doesent run as smooth from my experience. 
+* [Arduino IDE](https://www.arduino.cc/en/main/software) - Used for verifying telemetry connection and installs some drivers that may be required on older machines. 
 
 ## Transmitter Setup
 The following values are the way I configured my transmitter / receiver. Other solutions are possible. **DO NOT MAP THE TRANSMITTER TO CHANNELS 6, 7, or 8.**
@@ -60,4 +61,3 @@ Go to safety to see arming checks and disable as required.
 How to disable GPS? --> need to test more
 
 ARMING_RUDDER --> No disable option but can change it here
-
