@@ -1,0 +1,16 @@
+# Home 
+Welcome to the [University of Alberta](https://www.ualberta.ca/) [Aero Heavy Lift Group](http://aerohlg.com/) Advanced Class Data Acquisition System Wiki! Here you will find in depth resources for the 2019 Data Acquisition System (DAS) for UofA's Aero HLG Advanced Class aircraft for the SAE Aero Design competition. The programs are upgraded from the previous program located [here](https://github.com/MarkSherstan/Aero_HLG_2018_DAS).
+
+# Getting Started
+* Getting started with required python packages, setting up necessary configurations, and additional required programs.
+
+# Code 
+There are five different versions of the program, click on one to find out more such as wiring diagrams, usage, and more:
+* servo.py - Pixhawk 4 is only used to activate servos and does not control the plane.
+* FPV.py - FPV video feed is only displayed.
+* servo_FPV.py - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is also displayed.
+* servo_FC.py - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB).
+* servo_FC_FPV.py - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). FPV video feed is included with a targeting overlay.
+
+# Trouble Shooting 
+* Trouble shooting guide 
