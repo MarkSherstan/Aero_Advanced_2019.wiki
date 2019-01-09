@@ -13,4 +13,4 @@ There are five different versions of the program, click on one to find out more 
 * servo_FC_FPV.py - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). FPV video feed is included with a targeting overlay.
 
 # Trouble Shooting 
-* Trouble shooting guide 
+* [Trouble Shooting Guide](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Trouble-Shooting)
