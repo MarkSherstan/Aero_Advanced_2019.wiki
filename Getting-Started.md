@@ -17,6 +17,33 @@ All required dependencies should be installed with the three above packages (e.g
 * [APM Planner 2](http://ardupilot.org/planner2/) - Alternative to QGroundControl. All guides will refernce QGC. 
 * [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installation.html) - Gives more options but doesent run as smooth from my experience. 
 
+## Transmitter Setup
+The following values are the way I configured my transmitter / receiver. Other solutions are possible. **DO NOT MAP THE TRANSMITTER TO CHANNELS 6, 7, or 8.**
+
+### Transmitter Channels 
+* Channel 1 - Throttle
+* Channel 2 - Aileron
+* Channel 3 - Elevator
+* Channel 4 - Rudder
+* Channel 5 - Mode - Program to a switch
+
+### Receiver to PPM Encoder 
+* Receiver = 1  -  PPM Encoder = 3
+* Receiver = 2  -  PPM Encoder = 1
+* Receiver = 3  -  PPM Encoder = 2
+* Receiver = 4  -  PPM Encoder = 4
+* Receiver = 5  -  PPM Encoder = 5   -->   SC Switch
+
+### I/O PWM Out
+* Channel 1 --> Pin 1 --> Roll
+* Channel 2 --> Pin 2 --> Pitch
+* Channel 3 --> Pin 3 --> Throttle (must be armed)
+* Channel 4 --> Pin 4 --> Yaw
+* Channel 5 --> Pin 5 --> Do not connecting anything
+
+
+
+
 ## Setting Up Pixhawk 4
 * Refer to the page [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Pixhawk-4)
 
