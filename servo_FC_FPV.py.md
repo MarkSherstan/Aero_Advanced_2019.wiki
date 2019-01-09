@@ -1,21 +1,32 @@
-# Intro 
- Pixhawk 4 is only used to activate servos and does not control the plane. Provides useful telemetry data.
-# Usage
-Change "connectionString" variable to serial port / USB Port in a format similar to:
-* Linux - /dev/ttyUSB0
-* OSX - dev/tty.usbserial
-* Windows - com14
+# Intro
+Pixhawk 4 is used to activate servos and provide autostabilization to the plane. A FPV feed is used and overplayed with useful telemetry data and a crosshair provides targeting assistance for successful payload releases.
 
-You can look up the value in Arduino IDE --> Tools --> Port. For example on my Mac the variable is set as:
+# Usage
+Change the `connectionString` variable to match the correct port on your operating system. You can look up the value in [Arduino IDE](https://www.arduino.cc/en/main/software) by plugging in a telemetry radio via USB and going to --> Tools --> Port. For example on my Mac or PC (linux not tested) the variables are either:
 
 ```
 connectionString = "/dev/tty.usbserial-DN04K54A"    #MacOS
-connectionString = 'com8' 
+connectionString = 'com8'                           #Windows
 ```
 
-The following are case sensative:
+To run the program enter the following on the command line:
+
+```
+python servo_FC_FPV.py
+```
+
+To control the aircraft and/or program enter any of the following when in the **Aero HLG DAS - servo_FC.py** window:
+
 * r --> Toggle recording (will write file with current time stamp).
 * 1 --> Release CDA.
 * 2 --> Release habitat.
 * 3 --> Release water.
 * q --> Exit program, must be used to ensure recording is properly saved.
+
+
+# Wiring and Hardware
+## Aircraft
+![Aircraft Wiring]()
+
+## Ground Station
+![Ground Station Wiring]()
