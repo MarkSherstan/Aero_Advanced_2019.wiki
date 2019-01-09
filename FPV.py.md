@@ -1,9 +1,6 @@
 # Intro
 Displays FPV video feed from aircraft using OpenCV. The image capture device only works with Windows computers and must be set up properly. Refer to the trouble shooting guide and getting started for more information. 
 
-# Setup
-None
-
 # Usage
 Enter the following on the command line:
 ```
