@@ -1,5 +1,5 @@
 # Intro 
-
+ Pixhawk 4 is only used to activate servos and does not control the plane. Provides useful telemetry data.
 # Usage
 Change "connectionString" variable to serial port / USB Port in a format similar to:
 * Linux - /dev/ttyUSB0
