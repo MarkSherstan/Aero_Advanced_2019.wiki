@@ -40,4 +40,11 @@ The following tables are pulled for the data sheets provided with the hardware a
 
 https://www.diamondmm.com/product/diamond-vc500-one-touch-video-capture-edit-stream/
 
+
 SOFTWARE UTILITY/APPLICATION COMPLETE PACKAGE
+Unzip folder
+Open folder and run VC500
+Install Driver
+Install Software
+
+
