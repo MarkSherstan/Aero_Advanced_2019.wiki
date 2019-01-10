@@ -1,6 +1,20 @@
 # Intro
 
 
+## Hardware
+
+* AKK FX3 5.8 GHz FPV transmitter
+* Duo5800v4.1 FPV receiver
+* FatShark 700TVL FPV Camera
+* VC500 image capture device
+* Pixhawk 4 Flight Controller
+* 915 MHz SiK Telemetry Radio
+* PPM Encoder
+* Transmitter / Receiver
+* 3s LiPo Batteries
+* Assorted wires, connectors, etc...
+
+
 ## Custom Software
 The software was built and tested using Python 2.7.15. It will **NOT** work with Python 3. Download and install Python 2.7 from [here](https://www.python.org/downloads/release/python-2715/). Assuming a clean install the following packages / modules are required:
 
