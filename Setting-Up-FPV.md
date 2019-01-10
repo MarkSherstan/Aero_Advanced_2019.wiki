@@ -36,3 +36,8 @@ The following tables are pulled for the data sheets provided with the hardware a
 | 3                 | 5705	    | 5685	   | 5665	    | 5645	   | 5885	    | 5905	   | 5925	    | 5945	   | Band E	   |
 | 4                 | 5733 	    | 5752	   | 5771	    | 5790	   | 5809	    | 5828	   | 5847	    | 5866	   | Band B	   |
 | 5                 | 5865	    | 5845	   | 5825	    | 5805	   | 5785	    | 5765	   | 5745	    | 5725	   | Band A    |
+
+
+https://www.diamondmm.com/product/diamond-vc500-one-touch-video-capture-edit-stream/
+
+SOFTWARE UTILITY/APPLICATION COMPLETE PACKAGE
