@@ -75,3 +75,5 @@ Go to safety to see arming checks and disable as required.
 How to disable GPS? --> need to test more
 
 ARMING_RUDDER --> No disable option but can change it here
+
+SET UP GPS FIRST. TAKES SOME TIME TO ACQUIRE SATS/ 
