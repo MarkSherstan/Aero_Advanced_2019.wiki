@@ -76,4 +76,8 @@ How to disable GPS? --> need to test more
 
 ARMING_RUDDER --> No disable option but can change it here
 
-SET UP GPS FIRST. TAKES SOME TIME TO ACQUIRE SATS/ 
+SET UP GPS FIRST. TAKES SOME TIME TO ACQUIRE SATS
+
+Need to figure out how to keep servos closed?? Fail all the way closed or something?
+
+Need connections --> Get from clubs room 
