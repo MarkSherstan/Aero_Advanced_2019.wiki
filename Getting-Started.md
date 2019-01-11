@@ -18,6 +18,14 @@
 ## Custom Software
 The software was built and tested using Python 2.7.15. It will **NOT** work with Python 3. Download and install Python 2.7 from [here](https://www.python.org/downloads/release/python-2715/). Assuming a clean install the following packages / modules are required:
 
+C:\Python27\Scripts
+
+
+Install pip first (https://pip.pypa.io/en/stable/installing/). Must have command line path installed first.
+Download this file:https://bootstrap.pypa.io/get-pip.py
+Then run python get-pip.py
+Must add scripts to path as well then execute the following:
+
 ```
 pip install opencv-python
 pip install dronekit
