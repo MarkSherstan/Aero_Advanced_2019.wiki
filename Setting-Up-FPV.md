@@ -1,14 +1,8 @@
-# Intro 
-
-Should be blue not black when disconnected. Black indicates driver error. Try reinstalling and restarting computer or try [this](https://www.youtube.com/watch?v=0F2FuWTExoY) fix.
-
-Change video source: composite
-
-May need to install drivers multiple times and //or ez grabber. Also restarts 
-
+## Intro 
+The following page outlines how to pair the FPV transmitter and receiver and then display the video feed. 
 
 ## Transmitter and Receiver Tables 
-The following tables are pulled for the data sheets provided with the hardware and are placed here as a quick refernce.
+The following tables are pulled from the data sheets provided with the hardware and are placed here as a quick reference. To pair the transmitter and receiver the same frequency must be on both devices. To change the frequency on the transmitter use a combination of pressing and holding the buttons to match the numbers on the LCD screen to the tables below. A more in depth guide can be found at the bottom of the page [here](https://www.firstquadcopter.com/reviews/akk-fx3-5-8-ghz-video-transmitter-review/). **Ensure the Power Level is at least 400 otherwise video feed may be lost in flight**. The receiver values are programmed by also pressing the buttons located on the front and matching the number of beeps to the rows/columns on the table. 
 
 ### FPV Transmitter Menu Table
 
@@ -40,6 +34,11 @@ The following tables are pulled for the data sheets provided with the hardware a
 | 4                 | 5733 	    | 5752	   | 5771	    | 5790	   | 5809	    | 5828	   | 5847	    | 5866	   | Band B	   |
 | 5                 | 5865	    | 5845	   | 5825	    | 5805	   | 5785	    | 5765	   | 5745	    | 5725	   | Band A    |
 
+## Setting Up 
+Change video source: composite
+
+May need to install drivers multiple times and //or ez grabber. Also restarts 
+
 
 https://www.diamondmm.com/product/diamond-vc500-one-touch-video-capture-edit-stream/
 
@@ -52,4 +51,4 @@ Install Software
 
 
 
-Make sure to go back to main and complete everything else 
+
