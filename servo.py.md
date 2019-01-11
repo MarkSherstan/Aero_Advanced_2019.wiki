@@ -1,5 +1,5 @@
 # Intro
-Pixhawk 4 is only used to activate servos and does not control the plane. No FPV is used and a black screen provides useful telemetry data and control of the aircraft payload releases. 
+Pixhawk 4 is only used to activate servos and does not control the plane. No FPV is used and a black and green screen displays useful telemetry data which also controls the aircraft payload releases. 
 
 # Usage
 Change the `connectionString` variable to match the correct port on your operating system. You can look up the value in [Arduino IDE](https://www.arduino.cc/en/main/software) by plugging in a telemetry radio via USB and going to --> Tools --> Port. For example on my Mac or PC (linux not tested) the variables are either:
@@ -15,7 +15,7 @@ To run the program enter the following on the command line:
 python servo.py
 ```
 
-To control the aircraft and/or program enter any of the following when in the **Aero HLG DAS - Servo.py** window:
+To control the aircraft and/or program enter any of the following when in the **Aero HLG DAS - servo.py** window:
 
 * r --> Toggle recording (will write file with current time stamp).
 * 1 --> Release CDA.
