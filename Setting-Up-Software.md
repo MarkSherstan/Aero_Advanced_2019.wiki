@@ -40,3 +40,4 @@ The following applications will be used in addition to Python:
 * [APM Planner 2](http://ardupilot.org/planner2/) - Alternative to QGroundControl. All guides will reference QGC. 
 * [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installation.html) - Gives more options than APM Planner 2 but does not run as smooth from my experience. 
 * [Arduino IDE](https://www.arduino.cc/en/main/software) - Used for verifying telemetry connection and installs some drivers that may be missing on older computers. 
+* [EzGrabber](https://www.diamondmm.com/product/diamond-vc500-one-touch-video-capture-edit-stream/) - Used for displaying FPV video feed. 
