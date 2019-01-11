@@ -1,7 +1,7 @@
 ## Intro 
 The following guide aids in the setup of the Pixhawk 4 flight controller. 
 
-# Pixhawk
+# Pixhawk 4
 ## Version and Firmware
 The Pixhawk 4 can run both PX4 and ArduPilot software. The latest version of ArduPilot is required on the Pixhawk as the current PX4 software build does not support servo commands or channel overrides (January 2019). ArduPlane 3.9.4 is confirmed to be working and must be installed with ChibiOS.
 
