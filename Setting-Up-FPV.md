@@ -34,21 +34,18 @@ The following tables are pulled from the data sheets provided with the hardware 
 | 4                 | 5733 	    | 5752	   | 5771	    | 5790	   | 5809	    | 5828	   | 5847	    | 5866	   | Band B	   |
 | 5                 | 5865	    | 5845	   | 5825	    | 5805	   | 5785	    | 5765	   | 5745	    | 5725	   | Band A    |
 
-## Setting Up 
-Change video source: composite
+## Setting Up EzGrabber
+1. Navigate to the link located [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
+2. At the bottom of the page click on **Support & Downloads**
+3. Download the "SOFTWARE UTILITY/APPLICATION COMPLETE PACKAGE"
+4. Unzip the download and run VC500
+5. First: Install Driver
+6. Second: Install Software (this is the EzGrabber software)
 
-May need to install drivers multiple times and //or ez grabber. Also restarts 
+EzGrabber is outdated and the driver often gives issues. You may need to install the driver or software multiple times and restarting the computer sometimes helps. Once everything works one time (you get a good video feed) the program and drivers should not give you any more trouble. If any useful tips or tricks are found for getting the software to work without trouble shooting please let me know so I can add it to this guide. The main manual can be found [here](http://www.derbymagic.com/files/EZGrabber_manual.pdf).
 
-
-https://www.diamondmm.com/product/diamond-vc500-one-touch-video-capture-edit-stream/
-
-
-SOFTWARE UTILITY/APPLICATION COMPLETE PACKAGE
-Unzip folder
-Open folder and run VC500
-Install Driver
-Install Software
-
-
+In easy grabber the best results I could get were changing the settings to:
+* Video source: Composite
+* Video format: NTSC_M
 
 
