@@ -2,14 +2,14 @@
 Welcome to the [University of Alberta](https://www.ualberta.ca/) [Aero Heavy Lift Group](http://aerohlg.com/) Advanced Class Data Acquisition System Wiki! Here you will find in depth resources for the 2019 Data Acquisition System (DAS) for UofA's Aero HLG Advanced Class aircraft for the [SAE Aero Design](https://www.saeaerodesign.com/) competition. The programs are upgraded from the previous program located [here](https://github.com/MarkSherstan/Aero_HLG_2018_DAS).
 
 # Getting Started
-* [Getting started](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Getting-Started) with required python packages, setting up necessary configurations for the flight controller and FPV, and installing additional required programs.
+* [Getting started](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Getting-Started) with required python packages, setting up necessary configurations for the flight controller, pairing the FPV system, installing additional required programs, and much more.
 
 # Code 
-There are five different versions of the program, click on one to find out more such as wiring diagrams, usage, and more:
-* [servo.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo.py) - Pixhawk 4 is only used to activate servos and does not control the plane. Provides useful telemetry data. 
-* [FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/FPV.py) - FPV video feed is streamed using OpenCV and Python. 
-* [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py) - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is also displayed.
-* [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB).
+There are five similar but different programs, click on one to find out more such as wiring diagrams, usage, and more:
+* [servo.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo.py) - Pixhawk 4 is only used to activate servos and does not control the plane. Provides useful telemetry data but there is no visual feed. 
+* [FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/FPV.py) - FPV video feed is streamed using OpenCV and Python. There is no connection with the aircraft.
+* [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py) - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is displayed to aid in targeting. 
+* [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). There is no visual feed from the FPV. 
 * [servo_FC_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). FPV video feed is included with a targeting overlay.
 
 # Trouble Shooting 
