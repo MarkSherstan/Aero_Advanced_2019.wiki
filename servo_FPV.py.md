@@ -30,7 +30,8 @@ The index of `cap = cv2.VideoCapture(#)` may need to be adjusted to properly rea
 
 # Wiring and Hardware
 ## Aircraft
-![Aircraft Wiring]()
+![Aircraft Wiring](https://github.com/MarkSherstan/Aero_Advanced_2019/blob/master/Resources/wiringDiagrams/servo_FPV_Air_1.png)
+![Aircraft Wiring](https://github.com/MarkSherstan/Aero_Advanced_2019/blob/master/Resources/wiringDiagrams/servo_FPV_Air_2.png)
 
 ## Ground Station
-![Ground Station Wiring]()
+![Ground Station Wiring](https://github.com/MarkSherstan/Aero_Advanced_2019/blob/master/Resources/wiringDiagrams/servo_FPV_Ground.png)
