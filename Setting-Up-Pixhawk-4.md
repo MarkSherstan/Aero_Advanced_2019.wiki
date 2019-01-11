@@ -26,26 +26,19 @@ To update the firmware connect with [QGroundControl (QGC)](https://docs.qgroundc
 * Solid Red with SOS tone sequence: SD Card missing (or other SD error like bad format etc.)
 
 ## Calibration 
-The calibration 
+To calibrate the different sensors plug in the Pixhawk 4 via USB to QGC and navigate to the sensor tab. Follow the built in instructions based on the calibration being performed. If using the GPS ensure that compass 2 (secondary internal) is disabled and perform the calibration moving both the Pixhawk and GPS at the same time and in the same directions. 
 
-Compass must be calibrated with flight controller and not sperate. Disable compass 2 (secondary internal) due to interference from electronics in the area.
+Navigating to the radio tab the upper and lower limits of the radio can be calibrated. Again, follow the built in instructions. Once calibrated set the flight mode to the switch/knob on channel 5. A full list of flight modes can be found [here](http://ardupilot.org/plane/docs/flight-modes.html) but I would recommend to only set the following three:
+* MANUAL
+* STABILIZE
+* FBWB
 
-fLIGHT MODES. and fly by wire b (FBWB). 
+## Configuring Auxiliary (Dropping) Servos - Very Important
+With the Pixhawk 4 still plugged into QGC navigate to parameters and search for SERVO\#\_FUNCTION where the \# is 6, 7, or 8 and change the parameter from disabled to RCIN\# where \# is either 6, 7, or 8. Perform three times for 6, 7, and 8. 
 
+Note: Value must be either 6, 7, or 8 as 1-4 are used for standard controls and 5 is for switching flight modes. Channels higher than 8 are not supported and these must not be mapped to the transmitter.
 
-## Configuring Auxiliary (dropping) Servo
-* Connect to Q Ground Control
-* Navigate to parameters and search for SERVO\#\_FUNCTION where the ( ) is the number of the servo and change the parameter from disabled to RCIN ( )
-* Value must be either 6, 7, or 8 as 1-4 are used for standard controls and 5 is for switching flight modes. Channels higher than 8 are not supported and these must not be mapped to the transmitter.
-
- to ensure communication and help limit time out delays. The beta version or daily build must be used. Stable version will not work as of January 1, 2019.
-
-## PX4 Parameters that might be changed
-AHRS_GPS_USE
-ARMING_CHECK
-SERVO_RC --> Write instructions
-BRD_SAFETYENABLE --> make sure it is disabled as we have a shunt plug
-
+**This parameter section provides many options and settings for changing different functions of the aircraft. Make sure to read and understand the description before changing any parameter.**
 
 # Telemtry Radios
 Telemtry radios provide MAVLink communication between the ground station and the aircraft which allows for streaming of the altitude and activing servos.  
@@ -63,7 +56,4 @@ Use [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installa
 ## Updating
 **ONLY UPDATE THE FIRMWARE IF THERE IS A NEED TO DO SO**
 
-Ensure firmware is up to date on Telemetry Radios. Using QGroundControl go to, Vehicle set up --> Firmware --> and follow onscreen instructions.
-
-
-
+Using QGroundControl go to, Vehicle set up --> Firmware --> and follow onscreen instructions.
