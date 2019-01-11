@@ -1,5 +1,5 @@
 # Intro
-Pixhawk 4 is only used to activate servos and does not control the plane. No FPV is used and a black and green screen displays useful telemetry data which also controls the aircraft payload releases. 
+Pixhawk 4 is only used to activate servos and does not control the plane. No FPV is used and a black and green screen displays useful telemetry data.
 
 # Usage
 Change the `connectionString` variable to match the correct port on your operating system. You can look up the value in [Arduino IDE](https://www.arduino.cc/en/main/software) by plugging in a telemetry radio via USB and going to --> Tools --> Port. For example on my Mac or PC (linux not tested) the variables are either:
