@@ -11,7 +11,7 @@ pip install pySerial
 As the Pixhawk is not used as a flight controller there is no need for arming and there should still be full control of the dropping servos. If running into issues consider setting `ARMING_CHECK` to 0 in parameters on QGroundControl. 
 
 ### Trouble arming the plane 
-To bypass arming look at the `ARMING_RUDDER` parameter in QGC. Additionally, the pre flight safety checks can be toggled under the safety tab in GQC. 
+To bypass arming look at the `ARMING_RUDDER` parameter in QGC. Additionally, the pre flight safety checks can be toggled under the safety tab in GQC. Also ensure that `BRD_SAFETYENABLE` is disabled as a shunt plug is being used. 
 
 ### FPV Black Screen in EzGrabber
 Try [this](https://www.youtube.com/watch?v=0F2FuWTExoY) helpful YouTube video.
