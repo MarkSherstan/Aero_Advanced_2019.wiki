@@ -23,7 +23,7 @@ To control the aircraft and/or program enter any of the following when in the **
 * 3 --> Release water.
 * q --> Exit program, must be used to ensure recording is properly saved.
 
-The index of `cap = cv2.VideoCapture(#)` may need to be adjusted to properly read in a frame from the FPV. The # refers to a device (internal webcam, external webcam, USB capture device, etc...). Therefore if the computer has no capture device the index should be `0` otherwise try incrementing by `1` until the feed is displayed.
+The index of `cap = cv2.VideoCapture(#)` may need to be adjusted to properly read in a frame from the FPV. The # refers to a device (internal webcam, external webcam, USB capture device, etc...). Therefore if the computer has no capture device the index should be `0` otherwise try incrementing by `1` until the feed is displayed. The image capture device only works with Windows computers and must be set up properly. Refer to the trouble shooting guide and getting started for more information.
 
 # Wiring and Hardware
 ## Aircraft
