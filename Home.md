@@ -8,9 +8,9 @@ Welcome to the [University of Alberta](https://www.ualberta.ca/) [Aero Heavy Lif
 There are five similar but different programs, click on one to find out more such as wiring diagrams, usage, and more:
 * [servo.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo.py) - Pixhawk 4 is only used to activate servos and does not control the plane. Provides useful telemetry data but there is no visual feed. 
 * [FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/FPV.py) - FPV video feed is streamed using OpenCV and Python. There is no connection with the aircraft.
-* [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py) - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is displayed to aid in targeting. 
-* [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). There is no visual feed from the FPV. 
-* [servo_FC_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode, autostabilization, and fly by wire b (FBWB). FPV video feed is included with a targeting overlay.
+* [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py) - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is included with a targeting overlay compensating for a variety of factors. 
+* [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode and autostabilization. There is no visual feed from the FPV. 
+* [servo_FC_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode and autostabilization. FPV video feed is included with a targeting overlay compensating for a variety of factors. 
 
 # Trouble Shooting 
 * [Trouble Shooting Guide](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Trouble-Shooting) - Guide for fixing a variety of issues that were discovered during development. If anything is missing be sure to post an [issue](https://github.com/MarkSherstan/Aero_Advanced_2019/issues).
