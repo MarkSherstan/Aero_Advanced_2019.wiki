@@ -15,3 +15,4 @@
 
 ## Trouble Shooting
 * [Trouble Shooting](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Trouble-Shooting)
+* [Report an Issue](https://github.com/MarkSherstan/Aero_Advanced_2019/issues)
