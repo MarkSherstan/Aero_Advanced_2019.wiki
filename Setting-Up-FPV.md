@@ -51,3 +51,5 @@ Install Driver
 Install Software
 
 
+
+Make sure to go back to main and complete everything else 
