@@ -26,7 +26,8 @@ To control the aircraft and/or program enter any of the following when in the **
 
 # Wiring and Hardware
 ## Aircraft
-![Aircraft Wiring]()
+![Aircraft Wiring](https://github.com/MarkSherstan/Aero_Advanced_2019/blob/master/Resources/wiringDiagrams/servo_FC_Air_1.png)
+![Aircraft Wiring](https://github.com/MarkSherstan/Aero_Advanced_2019/blob/master/Resources/wiringDiagrams/servo_FC_Air_2.png)
 
 ## Ground Station
-![Ground Station Wiring]()
+![Ground Station Wiring](https://github.com/MarkSherstan/Aero_Advanced_2019/blob/master/Resources/wiringDiagrams/servo_FC_Ground.png)
