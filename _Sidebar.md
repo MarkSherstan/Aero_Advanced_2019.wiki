@@ -1,7 +1,7 @@
 **Getting Started**
 * [Main](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Getting-Started)
-* [Setting up FPV](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
-* [Setting up Pixhawk 4](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Pixhawk-4)
+  * [Setting up FPV](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
+  * [Setting up Pixhawk 4](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Pixhawk-4)
 
 **Code**
 * [servo.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo.py)
