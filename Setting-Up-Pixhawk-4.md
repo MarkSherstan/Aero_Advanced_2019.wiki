@@ -35,3 +35,5 @@ Use [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installa
 DO NOT COMPLETE --> ALREADY UPDATED. Only do if major gltich
 Ensure firmware is up to date on Telemetry Radios. Using QGroundControl go to, Vehicle set up --> Firmware --> and follow onscreen instructions.
 
+
+, and fly by wire b (FBWB). 
