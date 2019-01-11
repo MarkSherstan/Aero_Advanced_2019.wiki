@@ -45,7 +45,7 @@ Telemtry radios provide MAVLink communication between the ground station and the
 
 ## Pairing the Radios
 **ONLY CHANGE THE NET ID IF THERE IS A NEED TO DO SO**
-Use [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installation.html) and follow the guide [here](http://ardupilot.org/copter/docs/common-configuring-a-telemetry-radio-using-mission-planner.html) to pair the radios on a specific channel. The radios are currently configured on Net ID 17 (the default is 25)
+Use [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installation.html) and follow the guide [here](http://ardupilot.org/copter/docs/common-configuring-a-telemetry-radio-using-mission-planner.html) to pair the radios on a specific channel. The radios are currently configured on Net ID 17 (the default is 25).
 
 ## LEDs
 * green LED blinking - searching for another radios
