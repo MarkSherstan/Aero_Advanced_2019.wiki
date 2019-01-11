@@ -1,61 +1,40 @@
 # Intro
-
+The following guide outlines the necessary steps for setting up a functioning system. The links below provide information pertaining to a specific sub system while the remainder of this page provides general useful data. 
+* [Setting up Software](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Software)
+* [Setting Up Pixhawk 4](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Pixhawk-4)
+* [Setting Up FPV](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
 
 ## Hardware
-
+The following hardware is used:
 * AKK FX3 5.8 GHz FPV transmitter
 * Duo5800v4.1 FPV receiver
 * FatShark 700TVL FPV Camera
 * VC500 image capture device
 * Pixhawk 4 Flight Controller
-* 915 MHz SiK Telemetry Radio
+* 915 MHz SiK Telemetry Radios
+* Voltage Regulators
 * PPM Encoder
+* GPS Module
 * Transmitter / Receiver
 * 3s LiPo Batteries
-* Assorted wires, connectors, etc...
-
-
-## Custom Software
-The software was built and tested using Python 2.7.15. It will **NOT** work with Python 3. Download and install Python 2.7 from [here](https://www.python.org/downloads/release/python-2715/). Assuming a clean install the following packages / modules are required:
-
-C:\Python27\Scripts
-
-
-Install pip first (https://pip.pypa.io/en/stable/installing/). Must have command line path installed first.
-Download this file:https://bootstrap.pypa.io/get-pip.py
-Then run python get-pip.py
-Must add scripts to path as well then execute the following:
-
-```
-pip install opencv-python
-pip install dronekit
-pip install pyserial
-```
-
-All required dependencies should be installed with the three above packages (e.g. - numpy), otherwise read any given errors and install the missing requirements (also post an issue so I can update the guide to help others avoid the same issue).
-
-## Additional Applications
-* [QGroundControl](https://docs.qgroundcontrol.com/en/releases/daily_builds.html) - Must use beta version. Stable release does not work as of January 2019 due to FMU-V5
-* [APM Planner 2](http://ardupilot.org/planner2/) - Alternative to QGroundControl. All guides will refernce QGC. 
-* [Mission Planner](http://ardupilot.org/planner/docs/mission-planner-installation.html) - Gives more options but doesent run as smooth from my experience. 
-* [Arduino IDE](https://www.arduino.cc/en/main/software) - Used for verifying telemetry connection and installs some drivers that may be required on older machines. 
+* Assorted wires, connectors, servos, etc...
 
 ## Transmitter Setup
-The following values are the way I configured my transmitter / receiver. Other solutions are possible. **DO NOT MAP THE TRANSMITTER TO CHANNELS 6, 7, or 8.**
+The following values is the way I configured my transmitter / receiver. Other solutions are possible as long as **THE TRANSMITTER IS NOT MAPPED TO CHANNELS 6, 7, or 8**. Wiring diagrams are included in the function descriptions (e.g. - [servo_FC_FPV](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py)) if further clarification is required. 
 
 ### Transmitter Channels 
 * Channel 1 - Throttle
 * Channel 2 - Aileron
 * Channel 3 - Elevator
 * Channel 4 - Rudder
-* Channel 5 - Mode - Program to a switch
+* Channel 5 - Mode --> Program to a switch or dial
 
 ### Receiver to PPM Encoder 
-* Receiver = 1  -  PPM Encoder = 3
-* Receiver = 2  -  PPM Encoder = 1
-* Receiver = 3  -  PPM Encoder = 2
-* Receiver = 4  -  PPM Encoder = 4
-* Receiver = 5  -  PPM Encoder = 5   -->   SC Switch
+* Receiver 1  =  PPM Encoder 3
+* Receiver 2  =  PPM Encoder 1
+* Receiver 3  =  PPM Encoder 2
+* Receiver 4  =  PPM Encoder 4
+* Receiver 5  =  PPM Encoder 5 --> Switch/dial
 
 ### I/O PWM Out
 * Channel 1 --> Pin 1 --> Roll
@@ -64,28 +43,7 @@ The following values are the way I configured my transmitter / receiver. Other s
 * Channel 4 --> Pin 4 --> Yaw
 * Channel 5 --> Pin 5 --> Do not connecting anything
 
-
-
-
-## Setting Up Pixhawk 4
-* Refer to the page [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-Pixhawk-4)
-
-## Setting Up FPV
-* Refer to the page [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
-
-
 ## ARMING
-Down to the right on throttle otherwise servo 3 (throttle) wont do anything
-Compass must be calibrated with flight controller and not sperate. Disable compass 2 (secondary internal) due to interference from electronics in the area.
+To arm the aircraft all pre flight checks must pass when the left joystick on a mode 2 radio (throttle and rudder) is held down and to the right for at least three seconds. An error code will be given if a pre flight check fails. A good guide can be found [here](http://ardupilot.org/plane/docs/arming-your-plane.html) with more information. Entering into the safety tab on QGroundControl provides options for disabling specific pre flight checks (default is all). 
 
-Go to safety to see arming checks and disable as required.
-
-How to disable GPS? --> need to test more
-
-ARMING_RUDDER --> No disable option but can change it here
-
-SET UP GPS FIRST. TAKES SOME TIME TO ACQUIRE SATS
-
-Need to figure out how to keep servos closed?? Fail all the way closed or something?
-
-Need connections --> Get from clubs room 
+**Note:** The most common pre flight check fail is GPS related. It can take some time for the GPS to acquire enough satellites for accurate readings, therefore, give the system some time to connect. Once connected the aircraft can be restarted and will reacquire the satellite very quickly. 
