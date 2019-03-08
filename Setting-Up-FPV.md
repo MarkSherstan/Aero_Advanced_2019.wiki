@@ -35,7 +35,7 @@ The following tables are pulled from the data sheets provided with the hardware 
 | 5                 | 5865	    | 5845	   | 5825	    | 5805	   | 5785	    | 5765	   | 5745	    | 5725	   | Band A    |
 
 ## Setting Up EzGrabber
-1. Navigate to the link located [here](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Setting-Up-FPV)
+1. Navigate to the link located [here](https://www.diamondmm.com/product/diamond-vc500-one-touch-video-capture-edit-stream/)
 2. At the bottom of the page click on **Support & Downloads**
 3. Download the "SOFTWARE UTILITY/APPLICATION COMPLETE PACKAGE"
 4. Unzip the download and run VC500
@@ -47,5 +47,4 @@ EzGrabber is outdated and the driver often gives issues. You may need to install
 In easy grabber the best results I could get were changing the settings to:
 * Video source: Composite
 * Video format: NTSC_M
-
 
