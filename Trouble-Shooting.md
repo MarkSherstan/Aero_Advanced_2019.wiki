@@ -15,3 +15,6 @@ To bypass arming look at the `ARMING_RUDDER` parameter in QGC. Additionally, the
 
 ### FPV Black Screen in EzGrabber
 Try [this](https://www.youtube.com/watch?v=0F2FuWTExoY) helpful YouTube video.
+
+### FPV Defaulting to Built in Webcam
+Disable the webcam driver and restart your computer. Make sure index is zero in: `cam = cv2.VideoCapture(0)` 
