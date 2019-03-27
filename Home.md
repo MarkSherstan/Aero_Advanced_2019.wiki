@@ -11,6 +11,7 @@ There are five similar but different programs, click on one to find out more suc
 * [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py) - Pixhawk 4 is only used to activate servos and does not control the plane. FPV video feed is included with a targeting overlay compensating for a variety of factors. 
 * [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode and autostabilization. There is no visual feed from the FPV. 
 * [servo_FC_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py) - Pixhawk 4 is used to activate servos and also provides additional controls to the plane such as manual mode and autostabilization. FPV video feed is included with a targeting overlay compensating for a variety of factors. 
+* [Simplified](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Simple) - Check out this link for a reduced version of servo.py and servo_FPV.py.
 
 # Trouble Shooting 
 * [Trouble Shooting Guide](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Trouble-Shooting) - Guide for fixing a variety of issues that were discovered during development. If anything is missing be sure to post an [issue](https://github.com/MarkSherstan/Aero_Advanced_2019/issues).
