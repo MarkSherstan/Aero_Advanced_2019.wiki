@@ -17,4 +17,13 @@ To bypass arming look at the `ARMING_RUDDER` parameter in QGC. Additionally, the
 Try [this](https://www.youtube.com/watch?v=0F2FuWTExoY) helpful YouTube video.
 
 ### FPV Defaulting to Built in Webcam
-Disable the webcam driver and restart your computer. Make sure index is zero in: `cam = cv2.VideoCapture(0)` 
+Disable the webcam driver and restart your computer. Make sure index is zero in: `cam = cv2.VideoCapture(0)`
+
+### Lag in dropping command to actual drop
+Ensure the 3s LiPo battery is fully charged and all connections are secure on both the ground station and the aircraft. 
+
+### PM-07 Power Management Board not sending PWM signal to servo
+Try rebooting the Pixhawk or using the original I/O PWM Out adapter in the non simplified wiring diagrams/schematics.
+
+### General Pixhawk 4 Guide
+Click the link [here](https://docs.px4.io/en/assembly/quick_start_pixhawk4.html).
