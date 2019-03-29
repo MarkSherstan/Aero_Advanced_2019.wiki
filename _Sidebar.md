@@ -13,7 +13,7 @@
 * [servo_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FPV.py)
 * [servo_FC.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC.py)
 * [servo_FC_FPV.py](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/servo_FC_FPV.py)
-* [Simplified](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Simple)
+* [Simplified](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Simplified)
 
 ## Trouble Shooting
 * [Trouble Shooting](https://github.com/MarkSherstan/Aero_Advanced_2019/wiki/Trouble-Shooting)
